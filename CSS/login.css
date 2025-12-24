@@ -1,0 +1,51 @@
+body {
+  background-color: #24353f;
+}
+
+.login .smart-login {
+  background-color: #24353f;
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+  width: 60%;
+}
+
+.login .smart-login h1 {
+  color: #17a2b8;
+  font-size: 2.5rem;
+  font-weight: 500;
+  padding-bottom: 1.125rem;
+}
+.login .smart-login .inputs input {
+  background-color: transparent;
+  box-shadow: none;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.login .smart-login .inputs p {
+  margin-bottom: 10px;
+}
+
+.login .smart-login .inputs input::placeholder {
+  color: #b6ac9f;
+}
+
+.login .smart-login button {
+  background-color: transparent;
+  color: #17a2b8;
+  border-color: #17a2b8;
+  transition: all 0.5s;
+}
+.login .smart-login button:focus {
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+.login .smart-login button:hover {
+  background-color: #17a2b8;
+  color: #fff;
+}
+.login .smart-login p a {
+  text-decoration: none;
+  color: #fff;
+}
+.login .smart-login p a:hover {
+  text-decoration: underline;
+}

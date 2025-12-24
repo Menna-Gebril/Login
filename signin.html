@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/login.css" />
+  </head>
+  <body>
+    <section class="login text-center pt-5">
+      <div class="smart-login p-5 m-auto rounded">
+        <h1>Smart Login System</h1>
+        <div class="inputs">
+          <input
+            type="email"
+            class="form-control mb-3"
+            placeholder="Enter Your email"
+            id="userEmail"
+          />
+
+          <input
+            type="password"
+            class="form-control mb-3"
+            placeholder="Enter Your password"
+            id="userPassword"
+          />
+        </div>
+        <span class="text-danger d-none" id="msg">All inputs is required</span>
+        <span class="text-danger d-none" id="incorrect"
+          >incorrect email or password</span
+        >
+        <button class="btn w-100 my-2 sign-btn" id="login">Login</button>
+        <p class="text-white">
+          Don’t have an account?<a class="ps-2" href="./index.html">Sign Up</a>
+        </p>
+      </div>
+    </section>
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/signin.js"></script>
+  </body>
+</html>

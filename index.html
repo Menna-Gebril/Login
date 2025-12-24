@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/login.css" />
+  </head>
+  <body>
+    <section class="login pt-5">
+      <div class="smart-login p-5 m-auto rounded">
+        <h1 class="text-center">Smart Login System</h1>
+        <div class="inputs" id="inputData">
+          <input
+            type="text"
+            class="form-control mb-3"
+            placeholder="Enter Your name"
+            id="userName"
+          />
+          <p id="msgName" class="text-danger my-3 d-none">
+            Name must be 3-20 letters only
+          </p>
+
+          <input
+            type="email"
+            class="form-control mb-3"
+            placeholder="Enter Your email"
+            id="userEmail"
+          />
+          <p id="msgEmail" class="text-danger d-none">Invalid email</p>
+
+          <input
+            type="password"
+            class="form-control mb-3"
+            placeholder="Enter Your password"
+            id="userPassword"
+          />
+          <p id="msgPassword" class="text-danger d-none">
+            Password must have 1 uppercase, 1 lowercase, 1 number, 6-20 chars
+          </p>
+        </div>
+        <div class="text-center">
+          <span class="text-success d-none" id="success">Success</span>
+          <span class="text-danger d-none" id="msg"
+            >All inputs is required</span
+          >
+          <span class="text-danger d-none" id="existEmail"
+            >email is already exist</span
+          >
+          <span class="text-danger d-none" id="invalidData">
+            Please enter valid name, email, and password
+          </span>
+        </div>
+        <button class="btn w-100 my-2 sign-btn" id="signUp">Sign Up</button>
+        <p class="text-white text-center">
+          You have an account?<a class="ps-2" href="./signin.html">Signin</a>
+        </p>
+      </div>
+    </section>
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/login.js"></script>
+  </body>
+</html>

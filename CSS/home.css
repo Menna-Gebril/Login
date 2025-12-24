@@ -1,0 +1,35 @@
+nav {
+  background-color: #24353f;
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+nav ul li a#logOut {
+  /* padding-left: 10px; */
+  border: 2px solid #ffc107;
+  border-radius: 10px;
+  transition: all 0.5s;
+}
+nav ul li a#logOut:hover {
+  background-color: #ffc107;
+  color: #fff;
+}
+
+nav ul li a#logOut:focus {
+  box-shadow: 0 0 0 0.2rem #ffc10784;
+}
+
+.home {
+  background-color: #24353f;
+  min-height: 100vh;
+}
+.home .title {
+  background-color: #24353f;
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+
+  text-align: center;
+}
+
+.home .title h1 {
+  color: #17a2b8;
+  font-size: 2.5rem;
+  font-weight: 500;
+}
